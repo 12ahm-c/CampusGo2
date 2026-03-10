@@ -20,7 +20,7 @@ const app = express();
 // ==========================
 const allowedOrigins = [
   "http://localhost:5173",        // dev
-  "https://campus-go1-xixd.vercel.app/", // frontend deployed
+  "https://campus-go1.vercel.app", // frontend deployed
 ];
 
 const corsOptions = {
